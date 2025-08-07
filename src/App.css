@@ -1,0 +1,30 @@
+:root {
+  --background-color: #f1ba13;
+  --accent-color: #16c47f;
+}
+
+.container {
+  height: 100%;
+  background-color: #16c47f;
+  padding-top: env(safe-area=inset-top);
+  padding-bottom: env(safe-area);
+}
+
+.card {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 15px;
+  background-color: #90cb81;
+  border: 1px solid #000;
+  border-radius: 15px;
+  gap: 10px;
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: 10px;
+}
